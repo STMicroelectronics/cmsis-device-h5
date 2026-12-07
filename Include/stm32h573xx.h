@@ -4892,7 +4892,7 @@ typedef struct
 #define RNG_HTCR_HTCFG                      RNG_HTCR_HTCFG_Msk
 
 /********************  RNG Nist Compliance Values  ******************************/
-#define RNG_CR_NIST_VALUE                   (0x00F00E00U)
+#define RNG_CR_NIST_VALUE                   (0x00F01E00U)
 #define RNG_HTCR_NIST_VALUE                 (0x6A91U)
 #define RNG_NSCR_NIST_VALUE                 (0x3AF66U)
 
