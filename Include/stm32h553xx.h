@@ -20258,10 +20258,10 @@ typedef struct
 
 /********************  Bits definition for TAMP_OR register  ***************/
 #define TAMP_OR_OUT3_RMP_Pos               (1U)
-#define TAMP_OR_OUT3_RMP_Msk               (0x2UL << TAMP_OR_OUT3_RMP_Pos)         /*!< 0x00000006 */
+#define TAMP_OR_OUT3_RMP_Msk               (0x3UL << TAMP_OR_OUT3_RMP_Pos)         /*!< 0x00000006 */
 #define TAMP_OR_OUT3_RMP                   TAMP_OR_OUT3_RMP_Msk
-#define TAMP_OR_OUT3_RMP_0                 (0x1UL << TAMP_OR_OUT3_RMP_Pos)         /*!< 0x00100000 */
-#define TAMP_OR_OUT3_RMP_1                 (0x2UL << TAMP_OR_OUT3_RMP_Pos)         /*!< 0x00200000 */
+#define TAMP_OR_OUT3_RMP_0                 (0x1UL << TAMP_OR_OUT3_RMP_Pos)         /*!< 0x00000002 */
+#define TAMP_OR_OUT3_RMP_1                 (0x2UL << TAMP_OR_OUT3_RMP_Pos)         /*!< 0x00000004 */
 #define TAMP_OR_OUT5_RMP_Pos               (3U)
 #define TAMP_OR_OUT5_RMP_Msk               (0x1UL << TAMP_OR_OUT5_RMP_Pos)         /*!< 0x00000001 */
 #define TAMP_OR_OUT5_RMP                   TAMP_OR_OUT5_RMP_Msk
